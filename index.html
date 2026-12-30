@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#e9f8ff">
+<meta name="description" content="Web oficial de Zentra: sistema operativo, descargas, fondos de pantalla y novedades.">
+<title>Zentra — A new experience</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+<header class="topbar">
+  <a class="brand" href="#home" aria-label="Zentra inicio"><span class="brand-mark">Z</span><span>Zentra</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+  <nav id="mainNav">
+    <a href="#downloads" data-i18n="navDownloads">Descargas</a><a href="#about" data-i18n="navAbout">Acerca de</a>
+    <a href="#wallpapers" data-i18n="navWallpapers">Fondos</a><a href="#news" data-i18n="navNews">Noticias</a>
+    <a href="#github">GitHub</a><a class="nav-admin" href="admin.html">Administrar ↗</a>
+  </nav>
+  <button class="language-chip" id="languageButton" aria-label="Cambiar idioma">ES ▾</button>
+</header>
+
+<main>
+<section class="hero section" id="home">
+  <div class="hero-copy">
+    <div class="eyebrow"><span class="pulse"></span> THE OFFICIAL ZENTRA WEBSITE</div>
+    <h1>Technology,<br><span>reimagined.</span></h1>
+    <p class="hero-lead" data-i18n="heroLead">Descubre Zentra: un proyecto tecnológico con una visión propia.</p>
+    <div class="hero-actions"><a class="button primary" href="#downloads" data-i18n="exploreDownloads">Explorar descargas <span>↗</span></a><a class="button glass" href="#about" data-i18n="discoverZentra">Conocer Zentra</a></div>
+    <div class="hero-note"><span class="note-dot"></span><span data-i18n="heroNote">Un proyecto en evolución. Hecho para explorar nuevas ideas.</span></div>
+  </div>
+  <div class="hero-art">
+    <div class="art-glow"></div><div class="glass-orb orb-a"></div><div class="glass-orb orb-b"></div>
+    <div class="hero-image" id="heroImage"></div>
+    <div class="floating-card"><span class="mini-mark">Z</span><div><b>ZentraOS</b><small>Explore what’s next</small></div><span class="card-spark">✦</span></div>
+  </div>
+  <div class="scroll-hint">SCROLL TO EXPLORE <span>↓</span></div>
+</section>
+
+<section class="ticker"><div>ZEN­TRA <i>✦</i> DESIGN <i>✦</i> TECHNOLOGY <i>✦</i> NEW EXPERIENCES <i>✦</i> ZENTRA <i>✦</i> DESIGN <i>✦</i> TECHNOLOGY <i>✦</i></div></section>
+
+<section class="section content-section" id="downloads">
+  <div class="section-heading"><div><div class="eyebrow">GET ZENTRA</div><h2>Descargas<span class="blue-dot">.</span></h2><p>Versiones, herramientas y archivos oficiales del proyecto.</p></div><a class="text-link" href="admin.html">Gestionar contenido ↗</a></div>
+  <div class="download-grid" id="downloadGrid"></div>
+</section>
+
+<section class="about-band" id="about"><div class="about-visual"><div class="about-glass">Z</div><span class="bubble b1"></span><span class="bubble b2"></span><span class="bubble b3"></span></div><div class="about-copy"><div class="eyebrow">THE IDEA BEHIND ZENTRA</div><h2>Más que un<br><span>sistema operativo.</span></h2><p id="aboutText"></p><a class="button dark" href="#github">Conoce el proyecto ↗</a></div></section>
+
+<section class="section content-section" id="wallpapers"><div class="section-heading"><div><div class="eyebrow">MAKE IT YOURS</div><h2>Fondos de pantalla<span class="blue-dot">.</span></h2><p>Recursos visuales para personalizar tu dispositivo.</p></div></div><div class="wallpaper-grid" id="wallpaperGrid"></div></section>
+
+<section class="section content-section news-section" id="news"><div class="section-heading"><div><div class="eyebrow">WHAT'S NEW</div><h2>Últimas noticias<span class="blue-dot">.</span></h2><p>Novedades y actualizaciones de Zentra.</p></div></div><div class="news-list" id="newsList"></div></section>
+
+<section class="github-section" id="github"><div class="github-card"><div class="github-icon">⌘</div><div><div class="eyebrow">OPEN DEVELOPMENT</div><h2>Zentra en GitHub</h2><p>Explora los repositorios, el código y el desarrollo del proyecto.</p></div><a class="button primary" id="githubLink" href="https://github.com/" target="_blank" rel="noopener">Visitar GitHub ↗</a></div></section>
+</main>
+<footer><a class="brand" href="#home"><span class="brand-mark">Z</span><span>Zentra</span></a><span>© <span id="year"></span> Zentra Project. Todos los derechos reservados.</span><a href="admin.html">Panel de administración</a></footer>
+<div class="language-popover" id="languagePopover"><button data-lang="es">🇪🇸 Español</button><button data-lang="en">🇬🇧 English</button></div>
+<script src="app.js"></script>
+</body></html>
