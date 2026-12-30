@@ -1,0 +1,48 @@
+{
+  "siteName": "Zentra",
+  "tagline": "A new experience.",
+  "announcement": "Bienvenido al hogar oficial de Zentra.",
+  "downloads": [
+    {
+      "title": "ZentraOS 2.0",
+      "version": "2.0",
+      "status": "En desarrollo",
+      "description": "La pr贸xima evoluci贸n de ZentraOS. La informaci贸n de descarga se publicar谩 aqu铆 cuando est茅 lista.",
+      "file": "",
+      "size": "Por anunciar",
+      "date": "Pr贸ximamente",
+      "type": "Sistema operativo"
+    },
+    {
+      "title": "ZentraOS 1.0",
+      "version": "1.0",
+      "status": "Disponible pr贸ximamente",
+      "description": "Primera versi贸n de ZentraOS. A帽ade el enlace cuando publiques el archivo.",
+      "file": "",
+      "size": "Por anunciar",
+      "date": "Por anunciar",
+      "type": "Sistema operativo"
+    }
+  ],
+  "news": [
+    {
+      "date": "30/12/2026",
+      "title": "La web oficial de Zentra comienza aqu铆",
+      "description": "Estamos preparando el espacio oficial para las descargas, novedades y recursos de Zentra."
+    }
+  ],
+  "wallpapers": [
+    {
+      "title": "Zentra Aero",
+      "description": "Azul, agua y cristal.",
+      "image": "assets/zentra-hero.png",
+      "download": "assets/zentra-hero.png"
+    }
+  ],
+  "links": {
+    "github": "https://github.com/",
+    "community": "",
+    "support": ""
+  },
+  "about": "Zentra es un proyecto tecnol贸gico centrado en crear una experiencia de sistema operativo propia, clara y agradable. Este sitio re煤ne sus versiones, recursos, documentaci贸n y novedades."
+}
